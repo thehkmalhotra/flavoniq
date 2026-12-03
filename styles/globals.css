@@ -307,6 +307,7 @@ p {
 
 /* ================= NAV ================= */
 .nav {
+  padding: 10px 0;
   position: fixed;
   top: 0;
   left: 0;
@@ -326,19 +327,7 @@ p {
   height: 72px;
 }
 .logo {
-  font-weight: 700;
-  font-size: 1.7rem;
-  line-height: 1;
-  letter-spacing: -.035em;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.logo i {
-  width: 13px;
-  height: 13px;
-  border-radius: 50%;
-  background: var(--ink);
+  width: 100px;
 }
 .nav-links {
   display: flex;

@@ -126,7 +126,7 @@ export default function Home() {
       $("#rows").innerHTML = F.map((f) => `
         <li class="row" data-k="${f.k}" style="--c:${f.c};--on:${f.on}">
           <i class="r-fill"></i>
-          <div class="r-name"><small>Flavoniq · 60g jar</small><h3 class="h3">${f.prod}</h3><p class="r-tag">${f.tag}</p></div>
+          <div class="r-name"><small>Flavoniq · 50g jar</small><h3 class="h3">${f.prod}</h3><p class="r-tag">${f.tag}</p></div>
           <div class="r-price">${money(PRICE)}</div>
           <button class="btn add">Add to bag</button>
         </li>`).join("");
@@ -394,7 +394,7 @@ export default function Home() {
         on(row, "pointerenter", (e) => { if (e.pointerType === "mouse") setHot(row, true); });
         on(row, "pointerleave", (e) => { if (e.pointerType === "mouse") setHot(row, false); });
         on(add, "click", () => {
-          addItem({ id: f.k, name: f.prod, sub: "60g jar", price: PRICE });
+          addItem({ id: f.k, name: f.prod, sub: "50g jar", price: PRICE });
           fly(add, f.acc);
           add.textContent = "Added ✓";
           gsap.delayedCall(1.3, () => (add.textContent = "Add to bag"));
@@ -728,7 +728,9 @@ export default function Home() {
 
       <nav className="nav" id="nav">
         <div className="wrap">
-          <a href="#top" className="logo"><i></i>flavoniq</a>
+          <a href="#top">
+            <img src="/images/flavoniq-logo.webp" className="logo" />
+          </a>
           <div className="nav-links">
             <a href="#flavours">Flavours</a>
             <a href="#shop">Shop</a>
@@ -757,7 +759,7 @@ export default function Home() {
                 <a href="#shop" className="btn btn-ink">Shop the range</a>
                 <a href="#flavours" className="btn btn-line">Find your flavour</a>
               </div>
-              <p className="micro" id="heroMicro">60g jars · ₹149 each</p>
+              <p className="micro" id="heroMicro">50g jars · ₹149 each</p>
             </div>
             <ul className="stats" id="stats">
               <li className="stat"><b><span id="s4">4</span></b><span className="l">Bold flavours</span></li>
@@ -804,7 +806,7 @@ export default function Home() {
         <div className="wrap">
           <div className="sec-head">
             <div>
-              <p className="eyebrow">Shop · 60g jars · ₹149</p>
+              <p className="eyebrow">Shop · 50g jars · ₹149</p>
               <h2 className="h2 sp" aria-label="Stock up on crunch">
                 <span className="ln">STOCK UP</span>
                 <span className="ln">ON CRUNCH</span>
@@ -845,7 +847,7 @@ export default function Home() {
                     <span className="bx-brand">flavoniq</span>
                     <span className="bx-up">↑ This side up</span>
                     <span className="bx-row">
-                      <span className="bx-meta">4 × 60g · Air-popped</span>
+                      <span className="bx-meta">4 × 50g · Air-popped</span>
                       <span className="bx-count" id="bxCount">0 / 4</span>
                     </span>
                   </div>

@@ -15,7 +15,7 @@ const F = [
 ];
 const by = Object.fromEntries(F.map((f) => [f.k, f]));
 const PRICE = 149, BOX_PRICE = 499, SLOTS = 4;
-const WHATSAPP_NUMBER = "919876543210"; // country code + number, no "+", spaces or dashes
+const WHATSAPP_NUMBER = "919990653366"; // country code + number, no "+", spaces or dashes
 
 const D = [
   { e: "🌿", t: "Premium Bihar Makhana", d: "Sourced from Bihar's finest lotus farms, then sorted so only the best pops reach your jar." },
